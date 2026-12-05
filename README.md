@@ -1,12 +1,43 @@
 # StockFlow
 
+[![Launch StockFlow](https://img.shields.io/badge/Launch%20StockFlow-Live%20Application-94465D?style=for-the-badge)](https://getstockflow.onrender.com)
+
+**[Explore the live application →](https://getstockflow.onrender.com)**
+
+StockFlow is publicly deployed. Register a business to explore your own workspace. The free hosting service may take up to a minute to start.
+
+
 **Your business, beautifully in flow.**
 
 A multi-tenant retail inventory and point-of-sale web application, developed with the needs of a family textile business in mind and designed for other independent retailers. StockFlow brings inventory, checkout, customer records and operational reporting into one workspace.
 
-> Development prototype with locally verified workflows. Public deployment and production hardening are planned.
+> Publicly deployed full-stack prototype with verified core retail workflows. Commercial production hardening remains part of the future roadmap.
 
 ## Features
+
+## Application showcase
+
+### Landing page
+
+![StockFlow Landing Page](docs/screenshots/landing.png)
+
+### Application workspace
+
+| Dashboard | Inventory Management |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Inventory](docs/screenshots/inventory.png) |
+
+| Point of Sale | Generated Invoice |
+|---|---|
+| ![POS](docs/screenshots/pos.png) | ![Invoice](docs/screenshots/invoice.png) |
+
+| Business Analytics | Customer Management |
+|---|---|
+| ![Analytics](docs/screenshots/reports.png) | ![Customers](docs/screenshots/customers.png) |
+
+*Screenshots feature Gada Electronics, a demonstration workspace populated with fictional business data.*
+
+
 
 - Independent business registration, persistent sign-in and role-based staff management.
 - Product and category management, SKU/barcode lookup, printable barcode labels, stock adjustments and movement history.
@@ -99,9 +130,10 @@ Integration scripts live in `backend/tests/`. Run individual scripts with `node 
 
 ## Limitations and roadmap
 
-- Public hosting, email verification, password recovery, payment gateway integration and full GST compliance are not yet verified or implemented.
+- Public hosting is operational on Render. Email verification, password recovery, payment gateway integration and full GST compliance remain future enhancements.
+- Free-tier hosting may introduce cold-start delays.
 - Physical scanner and webcam reliability require real-device testing.
 - Security checks are partial, not an independent penetration test; manager and remaining cashier checks need coverage.
 - Historical invoice store details may reflect current settings; historical gross profit is not available.
-- Production deployment requires HTTPS, secure environment configuration, backups, monitoring and operational testing.
+- Commercial production readiness requires further security testing, automated backups, monitoring and operational validation.
 
